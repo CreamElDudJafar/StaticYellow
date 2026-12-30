@@ -1276,6 +1276,8 @@ Func_fcc08::
 
 Func_fcc23:
 	ld a, [wPikachuOverworldStateFlags]
+	bit 1, a
+	jr nz, .asm_fcc40
 	bit 5, a
 	jr nz, .asm_fcc40
 	ld a, [wPikachuOverworldStateFlags]
