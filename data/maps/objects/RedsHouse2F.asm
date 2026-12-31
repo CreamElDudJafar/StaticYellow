@@ -11,6 +11,7 @@ IF DEF(_DEBUG)
 ENDC
 
 	def_bg_events
+	bg_event  3,  1, TEXT_REDSHOUSE2F_WARDROBE
 
 	def_object_events
 
