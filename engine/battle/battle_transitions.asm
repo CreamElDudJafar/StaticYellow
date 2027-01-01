@@ -99,6 +99,9 @@ GetBattleTransitionID_WildOrTrainer:
 	ret
 
 GetBattleTransitionID_CompareLevels:
+	ld a, [wPartyCount]
+	and a
+	jr z, .normalLevel
 	ld hl, wPartyMon1HP
 .faintedLoop
 	ld a, [hli]
@@ -116,6 +119,7 @@ GetBattleTransitionID_CompareLevels:
 	ld a, [wCurEnemyLevel]
 	sub e
 	jr nc, .highLevelEnemy
+.normalLevel
 	res BIT_STRONGER_BATTLE_TRANSITION, c
 	ld a, 1
 	ld [wBattleTransitionSpiralDirection], a
