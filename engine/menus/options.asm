@@ -543,6 +543,7 @@ InitOptionsMenu:
 	ld de, OptionMenuCancelText
 	call PlaceString
 	xor a
+	ldh [hJoy5], a
 	ld [wOptionsCursorLocation], a
 	ld c, 6
 .loop
