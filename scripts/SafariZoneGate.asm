@@ -90,8 +90,6 @@ SafariZoneGateLeavingSafariScript:
 	call DisplayTextID
 	xor a
 	ld [wNumSafariBalls], a
-	ld [wSafariSteps], a
-	ld [wSafariSteps], a ; ?????
 	ld a, D_DOWN
 	ld c, 3
 	call SafariZoneEntranceAutoWalk
